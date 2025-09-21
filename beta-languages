@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beta Language Institute</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; line-height: 1.6; background: #f9f9f9; color: #333; }
+    header { background: #006400; color: #fff; padding: 20px; text-align: center; }
+    header h1 { margin: 0; font-size: 2.5em; }
+    header p { margin: 5px 0 0; font-style: italic; }
+    nav { background: #004d00; padding: 10px; text-align: center; }
+    nav a { color: #fff; text-decoration: none; margin: 0 15px; font-weight: bold; }
+    section { padding: 40px 20px; max-width: 1000px; margin: auto; }
+    section h2 { color: #004d00; margin-bottom: 10px; }
+    ul { list-style: none; padding: 0; }
+    ul li::before { content: "✔ "; color: #006400; }
+    footer { background: #333; color: #fff; text-align: center; padding: 20px; margin-top: 20px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Beta Language Institute</h1>
+    <p>Empowering Minds Through Language</p>
+
